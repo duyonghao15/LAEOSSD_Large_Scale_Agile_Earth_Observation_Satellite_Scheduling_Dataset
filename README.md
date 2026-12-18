@@ -16,7 +16,7 @@
   <strong>简体中文</strong> | <a href="./README_en.md">English</a>
 </p>
 
-**LAEOSSD**（Large-scale Agile Earth Observation Satellite Scheduling Dataset）是面向**大规模敏捷对地观测卫星任务调度问题（LAEOSSP）**的标准化、高保真基准数据集。数据集构建了 24 小时规划周期内的光学–SAR 异构敏捷卫星星座，涵盖真实的姿态机动、载荷成像、光照及星上资源约束。
+**LAEOSSD**（Large-scale Agile Earth Observation Satellite Scheduling Dataset）是面向 **大规模敏捷对地观测卫星任务调度问题（LAEOSSP）** 的标准化、高保真基准数据集。数据集构建了 24 小时规划周期内的光学–SAR 异构敏捷卫星星座，涵盖真实的姿态机动、载荷成像、光照及星上资源约束。
 
 > 完整的数据字段说明、数学模型、约束定义与推荐调度方案输出格式，请参阅数据集压缩包（`LAEOSSD.7z`）内附带的详细说明文档 `README.md`。
 
